@@ -34,13 +34,13 @@ body {
 }
 
 header {
-    background-color: cornflowerblue;
+    background-color: rgb(192, 136, 15);
     color: aqua;
     text-align: center;
 }
 
 .titulosuperior{
-    background-color:  #0a33ed;
+    background-color:  rgb(192, 136, 15);
     padding: 10px;
     letter-spacing: 5px;
 
@@ -49,7 +49,7 @@ header {
 
 
 .titulocentro {
-    color: white;
+    color: ;
     font-family: 'Rubik', sans-serif;
     font-size: 40px;
     margin: 26px;  
@@ -60,7 +60,7 @@ header {
 
 .tituloinferior{
     font-size: 20px;
-    background-color: #0db7f7;
+    background-color:rgb(192, 136, 15);
     color: white;
     text-align: right;
     padding: 10px;
@@ -68,7 +68,7 @@ header {
 
 section {
     width: 80%;
-    background-color: #eaeded;
+    background-color: rgb(192, 136, 15)d;
     color: grey;
     text-align: justify;
     padding-bottom: 20px;
@@ -78,7 +78,7 @@ section {
 }
 
 section h2 {
-    background-color: #0db7f7;
+    background-color: rgb(192, 136, 15);
     color: white;
     padding: 10px 10px;
 }
@@ -106,7 +106,7 @@ article img{
 
 footer {
     
-    background-color: #0db7f7;
+    background-color: rgb(192, 136, 15);
     color: white;
     text-align: center;
         
